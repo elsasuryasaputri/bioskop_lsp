@@ -1,0 +1,8 @@
+.hero-plain {
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url('img/cinema.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+}
